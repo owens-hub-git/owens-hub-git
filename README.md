@@ -1,6 +1,6 @@
 ## SWE
 
 
-- Based in Melbourne, Victoria
+- Based in Geelong, Victoria
 - Reach me: costio2004 @ gmail.com
 
